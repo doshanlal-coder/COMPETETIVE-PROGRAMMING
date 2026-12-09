@@ -689,8 +689,7 @@
 //     }
 // }
 
-
-//A. Three Piles
+// A. Three Piles
 
 // #include <bits/stdc++.h>
 // using namespace std;
@@ -703,7 +702,6 @@
 //         if(a<b) swap(a,b);
 //         if(a<c) swap(a,c);
 //         if(b<c) swap(b,c);
-
 
 //         if(a-c == 2 and b == a-1) cout<<"YES\n";
 //         else cout<<"NO\n";
@@ -733,4 +731,118 @@
 //         cout<<count<<endl;
 //     }
 // }
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+// A. Are They the Same?
+
+// #include <bits/stdc++.h>
+// using namespace std;
+// int main(){
+//     int t;
+//     cin>>t;
+//     while(t--){
+//         int n, k;
+//         cin>>n>>k;
+//         vector <int> a(n);
+//         vector <int> b(n);
+//         int odda = 0, oddb = 0, evena = 0, evenb = 0;
+//         for(int i = 0 ; i<n ; i++){
+//             cin>>a[i];
+//             if(a[i]%2 == 0) evena++;
+//             else odda++;
+
+//         }
+//         for(int i = 0 ; i<n ; i++){
+//             cin>>b[i];
+//             if(b[i]%2 == 0) evenb++;
+//             else oddb++;
+//         }
+
+//         if(evena == evenb) cout<<"YES\n";
+//         else if(evena > evenb and k%2 == 1) cout<<"YES\n";
+//         else if(evena < evenb and k%2 == 0) cout<<"YES\n";
+//         else cout<<"NO\n";
+//     }
+//     return 0;
+// }
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// MATH AND PHYSICS
+
+// #include <bits/stdc++.h>
+// using namespace std;
+// int main(){
+//     int t;
+//     cin>>t;
+//     while(t--){
+//         int n;
+//         cin>>n;
+
+//         int sum = 0;
+//         int countOnes = 0;
+//         vector <int> v(n);
+//         for (int i = 0 ; i < n ; i++){
+//             cin>>v[i];
+//             if(v[i] == 1) countOnes++;
+//             sum+=v[i];
+//         }
+//         if(countOnes == n) cout<<-1<<endl;
+//         else if(countOnes == n-1 and v[0] != 1){
+//             cout<<sum-countOnes<<endl;
+//         }
+//         else if(countOnes == n-1 and v[n-1] != 1){
+//             cout<<sum-countOnes<<endl;
+
+//         }
+//         else if(countOnes == n-2 and v[0] != 1 and v[n-1] != 1) cout<<v[0]+v[n-1]-1<<endl;
+//         else cout<<sum-1<<endl;
+//     }
+//     return 0;
+// }
+
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//                                              // MOVE BRACKET //
+
+// #include <bits/stdc++.h>
+// using namespace std;
+// int main()
+// {
+//     int t;
+//     cin >> t;
+//     while (t--)
+//     {
+//         int n;
+//         cin >> n;
+//         string s;
+//         cin >> s;
+//         int step = 0;
+//         for (int i = 0; i < n - 1; i++)
+//         {
+//             for (int j = i + 1; j < n; j++)
+//             {
+//                 if (s[i] == '(' and s[j] == ')')
+//                 {
+//                     s[i] = '0';
+//                     s[j] = '0';
+//                 }
+//             }
+//         }
+//         for (int i = 0; i < n; i++)
+//         {
+//             if (s[i] != '0')
+//             {
+//                 step++;
+//             }
+
+//         }
+//         cout << step / 2 << "\n";
+//     }
+// }
+
+
+
 
